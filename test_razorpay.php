@@ -2,9 +2,7 @@
 require 'vendor/autoload.php';
 use Razorpay\Api\Api;
 
-$api_key = 'rzp_test_LAXabxesVYicuW';
 
-$api_secret = 'v3IDQI92OHJn8F34DSGIVgod';
 $api = new Api($api_key, $api_secret);
 
 try {
@@ -18,4 +16,5 @@ try {
 } catch (Exception $e) {
     echo "Error: " . $e->getMessage();
 }
+
 ?>
