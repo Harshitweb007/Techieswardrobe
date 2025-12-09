@@ -5,8 +5,7 @@ use Razorpay\Api\Api;
 
 header('Content-Type: application/json');
 
-$api_key = 'rzp_test_LAXabxesVYicuW';
-$api_secret = 'v3IDQI92OHJn8F34DSGIVgod';
+
 $api = new Api($api_key, $api_secret);
 
 session_start();
@@ -66,4 +65,5 @@ try {
 }
 
 $conn->close();
+
 ?>
